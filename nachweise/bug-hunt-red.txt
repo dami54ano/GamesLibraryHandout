@@ -1,0 +1,31 @@
+-------------------------------------------------------------------------------
+Test set: ch.diethelm.backend.BugHuntRegressionTest
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 3, Errors: 0, Skipped: 0, Time elapsed: 8.312 s <<< FAILURE! -- in ch.diethelm.backend.BugHuntRegressionTest
+ch.diethelm.backend.BugHuntRegressionTest.releaseDate_acceptsTodayButRejectsTomorrow -- Time elapsed: 0.719 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: Heute ist ein gültiges Release-Datum ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:158)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:139)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:69)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:41)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:228)
+	at ch.diethelm.backend.BugHuntRegressionTest.releaseDate_acceptsTodayButRejectsTomorrow(BugHuntRegressionTest.java:46)
+
+ch.diethelm.backend.BugHuntRegressionTest.search_ignoresCase -- Time elapsed: 0.670 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: Suche muss Gross-/Kleinschreibung ignorieren ==> expected: <1> but was: <0>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:158)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:139)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:201)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:152)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:590)
+	at ch.diethelm.backend.BugHuntRegressionTest.search_ignoresCase(BugHuntRegressionTest.java:38)
+
+ch.diethelm.backend.BugHuntRegressionTest.delete_removesExistingGame -- Time elapsed: 0.057 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: DELETE muss den Datensatz entfernen ==> expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:158)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:139)
+	at org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:69)
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:41)
+	at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:255)
+	at ch.diethelm.backend.BugHuntRegressionTest.delete_removesExistingGame(BugHuntRegressionTest.java:29)
+
