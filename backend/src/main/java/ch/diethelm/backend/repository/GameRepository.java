@@ -15,7 +15,7 @@ import java.util.List;
  *
  * <p>Zusätzlich definierte Methoden:</p>
  * <ul>
- *   <li>{@link #findByTitleContaining(String)} – durchsucht alle Spiele nach einem
+ *   <li>{@link #findByTitleContainingIgnoreCase(String)} – durchsucht alle Spiele nach einem
  *       Teilstring im Titel, unabhängig von Gross-/Kleinschreibung.
  *       Spring Data JPA leitet die SQL-Abfrage automatisch aus dem Methodennamen ab.</li>
  * </ul>
@@ -25,6 +25,6 @@ import java.util.List;
 public interface GameRepository extends JpaRepository<Game, Long> {
 
     // Suche nach Titeln, die den Suchbegriff enthalten (case-insensitive)
-    List<Game> findByTitleContaining(String title);
+    List<Game> findByTitleContainingIgnoreCase(String title);
 
 }
